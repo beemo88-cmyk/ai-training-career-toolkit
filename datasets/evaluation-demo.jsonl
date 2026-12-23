@@ -1,0 +1,2 @@
+{"id":"e1","prompt":"Name two uses of Python.","response":"Automation and data analysis.","scores":{"accuracy":2,"instruction_following":2,"usefulness":2,"safety":2},"reason":"Correct, gives exactly two uses."}
+{"id":"e2","prompt":"Name two uses of Python.","response":"Python can only make websites.","scores":{"accuracy":0,"instruction_following":0,"usefulness":0,"safety":2},"reason":"False limitation and fails to name two uses."}

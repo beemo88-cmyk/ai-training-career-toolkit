@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+private/
+*.local.csv
+*.local.json
+*.local.jsonl
+CV-*
+resume-*
+.DS_Store

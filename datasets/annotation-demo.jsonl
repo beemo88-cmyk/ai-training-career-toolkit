@@ -1,0 +1,6 @@
+{"id":"a1","text":"The replacement arrived early and works perfectly.","label":"positive"}
+{"id":"a2","text":"The collection is scheduled for Friday.","label":"neutral"}
+{"id":"a3","text":"The item broke on the first day.","label":"negative"}
+{"id":"a4","text":"The new instructions were clear and useful.","label":"positive"}
+{"id":"a5","text":"The parcel contains three books.","label":"neutral"}
+{"id":"a6","text":"The support response did not address my problem.","label":"negative"}
